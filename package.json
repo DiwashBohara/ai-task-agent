@@ -1,0 +1,13 @@
+{
+  "name": "ai-task-management-agent",
+  "version": "1.0.0",
+  "description": "AI-powered CLI task management agent that categorizes, prioritizes, and stores tasks from natural language input.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
